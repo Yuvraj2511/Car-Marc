@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Engine</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+    }
+
+    .fade-in {
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .slide-in {
+      animation: slideIn 1s ease-out;
+    }
+
+    .zoom-in {
+      animation: zoomIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+
+    @keyframes slideIn {
+      from { transform: translateX(-50px); opacity: 0; }
+      to { transform: translateX(0); opacity: 1; }
+    }
+
+    @keyframes zoomIn {
+      0% { transform: scale(0.8); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    img.center {
+      display: block;
+      margin: 20px auto;
+      max-width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .engine-types {
+      margin-top: 30px;
+    }
+
+    .engine-types ul {
+      list-style-type: square;
+      padding-left: 20px;
+    }
+
+    .engine-types h3 {
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    
+    <div class="container">
+        <h1 class="slide-in site-title">🚗 Car Marc</h1>
+
+      <nav>
+        <ul>
+          <li><a href="CAR MARC.html">Home</a></li>
+          <li><a href="engine.html">Engine</a></li>
+          <li><a href="transmission.html">Transmission</a></li>
+          <li><a href="brakes.html">Brakes</a></li>
+          <li><a href="suspension.html">Suspension</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="feedback.html">Feedback</a></li> 
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container fade-in">
+      <h2>Engine</h2>
+      <video width="100%" height="500" controls autoplay muted loop poster="images/engine_poster.jpg">
+        <source src="C:\Users\0yuvr\Downloads\WEBSITE\Video\engine.mp4" type="video/mp4" >
+        Your browser does not support the video tag.
+      </video>
+      
+
+
+      <p>
+        An engine or motor is a machine designed to convert one or more forms of energy into mechanical energy.
+      </p>
+      <img src="C:\Users\0yuvr\Downloads\WEBSITE\Pictures\images (2).jpg" class="center" alt="Diagram of a car engine"><br>
+      <p>
+        Available energy sources include potential energy (e.g. energy of the Earth's gravitational field as exploited in hydroelectric power generation), heat energy (e.g. geothermal), chemical energy, electric potential and nuclear energy (from nuclear fission or nuclear fusion). Many of these processes generate heat as an intermediate energy form; thus heat engines have special importance. Some natural processes, such as atmospheric convection cells convert environmental heat into motion (e.g. in the form of rising air currents). Mechanical energy is of particular importance in transportation, but also plays a role in many industrial processes such as cutting, grinding, crushing, and mixing.
+      </p>
+
+      <p>
+        Other engines include electric motors (using electricity), pneumatic motors (compressed air), and biological molecular motors. Rocket engines use chemical oxidizers, while some advanced systems use nuclear power for propulsion.
+      </p>
+      <p>Mechanical heat engines convert heat into work via various thermodynamic processes. The internal combustion engine is perhaps the most common example of a mechanical heat engine in which heat from the combustion of a fuel causes rapid pressurisation of the gaseous combustion products in the combustion chamber, causing them to expand and drive a piston, which turns a crankshaft. Unlike internal combustion engines, a reaction engine (such as a jet engine) produces thrust by expelling reaction mass, in accordance with Newton's third law of motion.<br><br>                    
+        Apart from heat engines, electric motors convert electrical energy into mechanical motion, pneumatic motors use compressed air, and clockwork motors in wind-up toys use elastic energy. In biological systems, molecular motors, like myosins in muscles, use chemical energy to create forces and ultimately motion (a chemical engine, but not a heat engine).<br> <br>                   
+        Chemical heat engines which employ air (ambient atmospheric gas) as a part of the fuel reaction are regarded as airbreathing engines. Chemical heat engines designed to operate outside of Earth's atmosphere (e.g. rockets, deeply submerged submarines) need to carry an additional fuel component called the oxidizer (although there exist super-oxidizers suitable for use in rockets, such as fluorine, a more powerful oxidant than oxygen itself); or the application needs to obtain heat by non-chemical means, such as by means of nuclear reactions</p>
+
+      <img src="C:\Users\0yuvr\Downloads\WEBSITE\Pictures\en2.jpg" class="center" alt="Diagram of a car engine">
+
+      <div class="engine-types slide-in">
+        <h3>🔧 Common Types of Car Engines:</h3>
+        <ul>
+          <li>Inline Engine (I4, I6)</li>
+          <li>V Engine (V6, V8)</li>
+          <li>Boxer Engine (Flat)</li>
+          <li>Rotary Engine (Wankel)</li>
+          <li>Electric Motor (EV)</li><br>
+        </ul>
+        <img src="C:\Users\0yuvr\Downloads\WEBSITE\Pictures\enginetype.jpg" class="center" alt="Diagram of a car engine"><br>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Car Info. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
+
+</body>
+</html>

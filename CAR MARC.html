@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Parts and Their Working</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+    animation: fadeIn 1s ease-in-out both;
+}
+
+h2, p, ul, .button {
+    opacity: 0;
+    animation: fadeIn 1s ease-out forwards;
+}
+
+h2 { animation-delay: 0.3s; }
+p, ul { animation-delay: 0.5s; }
+.button { animation-delay: 0.8s; }
+
+/* Button hover scale */
+.button {
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.button:hover {
+    transform: scale(1.05);
+}
+
+/* Smooth transition for theme switch */
+body {
+    transition: background 0.4s, color 0.4s;
+}
+
+header, footer, nav ul li a, .button {
+    transition: background 0.4s, color 0.4s;
+}
+
+        /* General Styling */
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #0d1b2a;
+            color: #e0e1dd;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+        }
+
+        h1, h2 {
+            font-size: 2.5rem;
+            color: #90caf9;
+        }
+
+        p, ul {
+            font-size: 1.2rem;
+            color: #e0e1dd;
+            text-align: left;
+        }
+
+        /* Header */
+        header {
+            background: #1b263b;
+            padding: 20px 0;
+            color: #90caf9;
+            position: relative;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        nav ul li {
+            display: inline;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #e0e1dd;
+            font-size: 18px;
+            font-weight: bold;
+            padding: 10px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            background: #90caf9;
+            color: #0d1b2a;
+            border-radius: 5px;
+        }
+
+        /* Button Styling */
+        .button {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #90caf9;
+            color: #0d1b2a;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background 0.3s ease-in-out;
+        }
+
+        .button:hover {
+            background: #64b5f6;
+        }
+
+        /* Footer */
+        footer {
+            background: #1b263b;
+            color: #e0e1dd;
+            padding: 10px 0;
+            text-align: center;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <button id="toggleTheme" style="position:absolute; top:20px; left:20px;">🌙</button>
+        <img src="C:\Users\0yuvr\Downloads\WEBSITE\Pictures\fotor-2025041020247.png" alt="Car Marc Logo" class="logo" height="150">
+        <div class="container">            
+            <nav>
+                <ul>
+                    <li><a href="engine.html">Engine</a></li>
+                    <li><a href="transmission.html">Transmission</a></li>
+                    <li><a href="brakes.html">Brakes</a></li>
+                    <li><a href="suspension.html">Suspension</a></li>
+                    <li><a href="quiz.html">Quiz</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="fade-in">
+        <div class="container">
+            <h2>Welcome to Car Marc</h2>
+            <p>Car Marc is a comprehensive learning platform designed for automotive enthusiasts, engineers, and curious minds eager to delve into the fascinating world of car mechanics. Whether you're a beginner looking to understand the basics of car parts or an expert wanting to refresh your knowledge, Car Marc offers in-depth insights into the key components that power and maintain vehicles.</p>
+            <p>Our interactive lessons and detailed explanations cover essential car parts, including:</p>
+            <ul>
+                <li><strong>Engine Mechanics:</strong> Learn how the heart of a vehicle works, transforming energy into motion with precision.</li>
+                <li><strong>Transmission Systems:</strong> Discover the inner workings of the transmission, ensuring smooth and efficient power transfer to the wheels.</li>
+                <li><strong>Braking Technology:</strong> Understand the advanced systems that keep vehicles safe by bringing them to a halt with reliable precision.</li>
+                <li><strong>Suspension Design:</strong> Explore how suspension systems absorb road shocks, ensuring a smooth and comfortable ride for drivers and passengers alike.</li>
+            </ul>
+            <p>At Car Marc, we believe that knowledge is the key to enhancing your understanding of modern automobiles. With our expertly crafted courses, you'll gain a deeper appreciation of the technology that drives innovation in the automotive industry. Join us and start your learning journey today!</p>
+            
+            <h2>Course Registration</h2>
+            <p>Interested in learning more about car mechanics? Register for our course to dive deeper into the fascinating world of car parts and engineering!</p>
+            <a href="register.html" class="button">Register Now</a>
+
+            <h2>Explore Car Parts</h2>
+            <p>Click below to explore the key car parts in-depth:</p>
+            <ul>
+                <li>✨ Discover the <a href="engine.html">Engine</a> – The powerhouse that converts energy into motion, propelling vehicles with unmatched efficiency.</li>
+                <li>✨ Understand the <a href="transmission.html">Transmission</a> – The sophisticated system that seamlessly transfers power to the wheels, ensuring smooth and dynamic driving experiences.</li>
+                <li>✨ Learn about <a href="brakes.html">Brakes</a> – The safety cornerstone that brings cars to a halt with precision and reliability, using cutting-edge technology.</li>
+                <li>✨ Experience <a href="suspension.html">Suspension</a> Mastery – The unsung hero that absorbs road imperfections, delivering comfort and control like never before.</li>
+            </ul>
+            <p>Get ready to unlock the secrets behind the mechanics that make modern vehicles marvels of engineering. Click through to explore each part in depth and fuel your curiosity! 🌟</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Car Info. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script>
+        const toggleButton = document.getElementById('toggleTheme');
+        const body = document.body;
+    
+        toggleButton.addEventListener('click', () => {
+            body.classList.toggle('light-mode');
+    
+            // Update icon based on theme
+            if (body.classList.contains('light-mode')) {
+                toggleButton.textContent = '🌞';
+            } else {
+                toggleButton.textContent = '🌙';
+            }
+        });
+    </script>
+    
+</body>
+</html>
+
+
+
+

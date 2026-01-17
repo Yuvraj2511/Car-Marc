@@ -1,0 +1,222 @@
+/* General Styling */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #0d1b2a;
+    color: #e0e1dd;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    background: linear-gradient(90deg, #1b263b, #2a3d5f);
+    padding: 20px 0;
+    text-align: center;
+    color: #90caf9;
+    border-radius: 0 0 8px 8px;
+}
+
+/* Navigation */
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #e0e1dd;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background: #90caf9;
+    color: #0d1b2a;
+    border-radius: 5px;
+}
+
+/* Form Styling */
+form {
+    max-width: 400px;
+    margin: auto;
+    text-align: left;
+    background: #1b263b;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+label {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #2a3d5f;
+    border-radius: 5px;
+    font-size: 14px;
+    background: #0d1b2a;
+    color: #e0e1dd;
+}
+
+textarea {
+    resize: none;
+}
+
+.error {
+    color: #ff6b6b;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* Button Styling */
+button {
+    display: block;
+    margin-top: 15px;
+    padding: 12px;
+    background: #1e88e5;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    width: auto;
+    text-align: left;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1565c0;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(90deg, #2a3d5f, #1b263b);
+    color: #e0e1dd;
+    padding: 15px 0;
+    text-align: center;
+    margin-top: 20px;
+    border-radius: 8px 8px 0 0;
+}
+
+
+/* Ensure labels and radio buttons align properly */
+.question {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+
+label {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Adds spacing between radio button and text */
+    cursor: pointer;
+}
+
+/* Ensure radio buttons are before options and left-aligned */
+input[type="radio"] {
+    margin: 0;
+    width: 18px;
+    height: 18px;
+}
+.center{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+}
+.error {
+    color: red;
+    font-size: 0.9em;
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #90caf9;
+    transition: transform 0.3s;
+}
+.theme-toggle:hover {
+    transform: scale(1.2);
+}
+
+/* Light Mode */
+body.light-mode {
+    background: #f4f4f4;
+    color: #111111;
+}
+
+body.light-mode header,
+body.light-mode footer {
+    background: #e6e6e6;
+    color: #111111;
+}
+
+body.light-mode h1,
+body.light-mode h2 {
+    color: #111111;
+}
+
+body.light-mode nav ul li a {
+    color: #111111;
+}
+
+body.light-mode nav ul li a:hover {
+    background: #111111;
+    color: #ffffff;
+}
+
+body.light-mode .button {
+    background: #111111;
+    color: #ffffff;
+}
+
+body.light-mode .button:hover {
+    background: #333333;
+}
+
+/* Optional: if you use <p> and <ul> inside containers */
+body.light-mode p,
+body.light-mode ul {
+    color: #222222;
+}
+
+
+.site-title {
+    font-family: 'Pacifico', cursive;
+    font-size: 2.5rem;
+    color: #8ddce3;
+  }
+  
+
+
+
